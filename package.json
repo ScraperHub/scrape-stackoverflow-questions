@@ -1,0 +1,17 @@
+{
+  "name": "stackoverflow-web-scraping-guide-using-crawlbase",
+  "version": "1.0.0",
+  "description": "Stackoverflow Web Scraping Guide Using Crawlbase",
+  "main": "index.js",
+  "scripts": {
+    "generic": "node generic_scraper.js",
+    "custom": "node custom_scraper.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Neil R. Zamora",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "crawlbase": "^1.0.2"
+  }
+}
