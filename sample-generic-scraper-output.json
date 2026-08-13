@@ -1,6 +1,6 @@
 {
   "original_status": 200,
-  "pc_status": 200,
+  "cb_status": 200,
   "url": "https://stackoverflow.com/questions/tagged/javascript",
   "domain_complexity": "standard",
   "body": {
